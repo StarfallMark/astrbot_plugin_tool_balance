@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>工具天平</title>
+  <link rel="stylesheet" href="./app.css" />
+</head>
+<body>
+  <main class="tb-shell">
+    <header class="tb-header">
+      <div>
+        <span class="tb-eyebrow">AstrBot 插件</span>
+        <h1>工具天平</h1>
+        <p class="tb-sub">把同类工具挂到「天平条目」下，定义触发方式与判断方式，让 LLM 在候选工具间做选择。</p>
+      </div>
+      <div class="tb-actions">
+        <label class="tb-switch">
+          <input id="showToolUsed" type="checkbox" />
+          <span>返回工具调用（调试）</span>
+        </label>
+        <button id="addEntry" class="tb-btn tb-btn-ghost" type="button">＋ 新建条目</button>
+        <button id="save" class="tb-btn tb-btn-primary" type="button">保存</button>
+      </div>
+    </header>
+
+    <div id="entries" class="tb-entries"></div>
+    <div id="empty" class="tb-empty" hidden>
+      还没有天平条目，点击右上角「新建条目」开始。
+    </div>
+
+    <div id="toast" class="tb-toast" hidden role="status"></div>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+"""AstrBot 工具天平 (Tool Balance) plugin."""

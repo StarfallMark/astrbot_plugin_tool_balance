@@ -1,0 +1,16 @@
+name: astrbot_plugin_tool_balance
+display_name: 工具天平
+author: StarfallMark
+version: 0.0.1
+desc: 让用户把多个同类工具挂到天平条目下，按简介/触发词/工具三种方式触发，由 LLM 或规则在候选工具间做选择并引导调用。
+repo: https://github.com/StarfallMark/astrbot_plugin_tool_balance
+category: 工具
+tags:
+  - 工具
+  - 选择
+  - 天平
+  - 路由
+astrbot_version: ">=4.24.2"
+pages:
+  - name: 工具天平
+    title: 工具天平
